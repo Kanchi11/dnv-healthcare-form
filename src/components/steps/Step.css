@@ -1,0 +1,1210 @@
+
+   .step-container {
+    background: transparent;
+    padding: 40px 32px 64px 32px;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    min-height: 600px;
+  }
+  
+  .step-container h2 {
+    color: #333;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 40px 0;
+    font-family: 'Nunito Sans', sans-serif;
+    background: transparent;
+  }
+  
+  .step-container h3 {
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 48px 0 16px 0;
+    font-family: 'Nunito Sans', sans-serif;
+    background: transparent;
+  }
+  
+  .step-container h4 {
+    color: #333;
+    font-size: 15px;
+    margin: 0;
+    font-weight: 600;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     SECTION DESCRIPTIONS & LABELS
+     ================================================================= */
+  .section-description {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 24px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .section-subtitle {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .field-label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #333;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     FORM SECTIONS
+     ================================================================= */
+  .form-section,
+  .contact-section,
+  .organization-section,
+  .service-section,
+  .location-section {
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .question-section {
+    margin-bottom: 64px;
+  }
+  
+  .question-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .question-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     FORM LAYOUT - Rows and Grids
+     ================================================================= */
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .form-row-three {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 16px;
+  }
+  
+  /* =================================================================
+     RADIO & CHECKBOX INPUTS
+     ================================================================= */
+  .radio-group {
+    margin: 20px 0;
+  }
+  
+  .radio-label,
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .radio-label input[type="radio"],
+  .checkbox-label input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+  }
+  
+  .radio-inline {
+    display: flex;
+    gap: 30px;
+    margin-top: 12px;
+  }
+  
+  .radio-label-inline {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .radio-label-inline input {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+  }
+  
+  /* =================================================================
+     EMAIL VERIFICATION
+     ================================================================= */
+  .email-verification {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  
+  .btn-verify {
+    padding: 8px 20px;
+    background: white;
+    color: #1e4d8b;
+    border: 1px solid #1e4d8b;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-verify:hover {
+    background: #f0f4f8;
+  }
+  
+  .verification-badge {
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .not-verified {
+    background: #fff3cd;
+    color: #856404;
+  }
+  
+  .verified {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  /* =================================================================
+     CONTACT SECTIONS
+     ================================================================= */
+  .contact-section {
+    margin-bottom: 64px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #E0E0E0;
+  }
+  
+  .contact-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  
+  .contact-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #4E4E4E;
+    margin-bottom: 16px;
+    margin-top: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     LOCATION CARDS - Site Information Step
+     ================================================================= */
+  .location-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  
+  .location-card-option {
+    border: 2px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+  }
+  
+  .location-card-option:hover {
+    border-color: #1e4d8b;
+    background: #F8FAFC;
+  }
+  
+  .location-card-option.selected {
+    border-color: #1e4d8b;
+    background: #E2F0F8;
+  }
+  
+  .card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .card-description {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     UPLOAD METHOD CARD
+     ================================================================= */
+  .upload-method-card {
+    border: 2px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #FFFFFF;
+    margin-top: 20px;
+  }
+  
+  .upload-method-card:hover {
+    border-color: #0056A3;
+    background: #F8FAFC;
+  }
+  
+  .upload-method-card.selected {
+    border-color: #0056A3;
+    background: #E2F0F8;
+  }
+  
+  .upload-method-card .card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .upload-method-card .card-description {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     FILE UPLOAD SECTION - Blue Container
+     ================================================================= */
+  .file-upload-section {
+    margin-top: 32px;
+    padding: 40px 32px 64px 32px;
+    background: #E2F0F8;
+    border-radius: 8px;
+    box-sizing: border-box;
+  }
+  
+  .file-drop-zone {
+    border: 2px dashed #3182CE;
+    border-radius: 8px;
+    padding: 64px 24px;
+    text-align: center;
+    background: #FFFFFF;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    box-sizing: border-box;
+  }
+  
+  .file-drop-zone.dragging {
+    border-color: #0056A3;
+    background: #E2F0F8;
+  }
+  
+  .upload-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .upload-icon svg {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .upload-icon svg path,
+  .upload-icon svg circle {
+    stroke: #6B7280;
+  }
+  
+  .upload-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .upload-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-select-file {
+    padding: 12px 32px;
+    background: #0056A3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    height: 48px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-select-file:hover {
+    background: #004080;
+  }
+  
+  .download-template {
+    font-size: 14px;
+    color: #0056A3;
+    text-decoration: underline;
+    cursor: pointer;
+    margin: 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .download-template:hover {
+    color: #004080;
+  }
+  
+  /* =================================================================
+     UPLOADED FILES SECTION
+     ================================================================= */
+  .uploaded-files-section {
+    margin-top: 32px;
+    padding: 0;
+  }
+  
+  .uploaded-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 16px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .uploaded-file-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+  }
+  
+  .uploaded-file-item:last-child {
+    margin-bottom: 0;
+  }
+  
+  .file-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .file-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: #0056A3;
+  }
+  
+  .file-info {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .file-name {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .file-size {
+    font-size: 13px;
+    color: #999;
+    font-family: 'Nunito Sans', sans-serif;
+    margin-left: auto;
+  }
+  
+  .btn-remove-file {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #0056A3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+    transition: all 0.2s;
+  }
+  
+  .btn-remove-file:hover {
+    background: #004080;
+  }
+  
+  .services-section {
+    margin-bottom: 40px;
+  }
+  
+  .service-tabs {
+    display: flex;
+    gap: 8px;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 24px;
+    overflow-x: auto;
+  }
+  
+  .service-tab {
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .service-tab:hover {
+    color: #1e4d8b;
+  }
+  
+  .service-tab.active {
+    color: #1e4d8b;
+    border-bottom-color: #1e4d8b;
+    font-weight: 600;
+  }
+  
+  .search-bar {
+    position: relative;
+    margin-bottom: 24px;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px 40px 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .search-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+  }
+  
+  .service-grid-three-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  .service-grid-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  .service-category-box {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+  }
+  
+  .category-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 16px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e0e0e0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .category-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .btn-add-other-service {
+    padding: 10px 20px;
+    background: white;
+    color: #1e4d8b;
+    border: 1px solid #1e4d8b;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-bottom: 24px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-add-other-service:hover {
+    background: #f0f4f8;
+  }
+  
+  .other-service-section {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+    background: white;
+    margin-top: 16px;
+    margin-bottom: 24px;
+  }
+  
+  .other-service-heading {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 16px 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .other-service-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .other-service-field {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .other-service-field:focus {
+    outline: none;
+    border-color: #1e4d8b;
+    box-shadow: 0 0 0 2px rgba(30, 77, 139, 0.1);
+  }
+  
+  .btn-remove-other {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: opacity 0.2s;
+  }
+  
+  .btn-remove-other:hover {
+    opacity: 0.7;
+  }
+  
+  /* =================================================================
+     STANDARDS & CERTIFICATIONS SECTION
+     ================================================================= */
+  .standards-section {
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid #e0e0e0;
+  }
+  
+  .standards-section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 24px 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .standards-select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .standards-select:focus {
+    outline: none;
+    border-color: #1e4d8b;
+    box-shadow: 0 0 0 2px rgba(30, 77, 139, 0.1);
+  }
+  
+  .date-input,
+  .date-range-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .date-input:focus,
+  .date-range-input:focus {
+    outline: none;
+    border-color: #1e4d8b;
+    box-shadow: 0 0 0 2px rgba(30, 77, 139, 0.1);
+  }
+  
+  .standards-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .standard-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: #e6f2ff;
+    color: #1e4d8b;
+    border: 1px solid #1e4d8b;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .date-tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .date-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: #1e4d8b;
+    color: white;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .tag-remove-btn {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+    margin-left: 4px;
+    line-height: 1;
+  }
+  
+  .tag-remove-btn:hover {
+    opacity: 0.7;
+  }
+  
+  .btn-add-date {
+    padding: 10px 24px;
+    background: #0056A3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    height: 44px;
+    white-space: nowrap;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-add-date:hover {
+    background: #004080;
+  }
+  
+  .btn-add-date:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: #999;
+  }
+  
+  /* =================================================================
+     REVIEW & SUBMIT - Section Cards
+     ================================================================= */
+  .review-section-card {
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  
+  .review-section-card:first-of-type {
+    margin-top: 0;
+  }
+  
+  .review-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1A3A70;
+    color: white;
+    padding: 16px 20px;
+  }
+  
+  .section-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 1;
+    text-align: left;
+    font-family: 'Nunito Sans', sans-serif;
+    outline: none;
+  }
+  
+  .toggle-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+  }
+  
+  .toggle-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .section-title {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-edit {
+    padding: 6px 16px;
+    background: transparent;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Nunito Sans', sans-serif;
+    outline: none;
+  }
+  
+  .btn-edit:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  .review-section-content {
+    padding: 24px;
+    background: #FFFFFF;
+  }
+  
+  .review-subsection {
+    margin-bottom: 24px;
+  }
+  
+  .review-subsection:last-child {
+    margin-bottom: 0;
+  }
+  
+  .review-subsection-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #666;
+    margin: 0 0 16px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .review-item {
+    display: flex;
+    padding: 16px 0;
+    border-bottom: 1px solid #F0F0F0;
+  }
+  
+  .review-item:last-child {
+    border-bottom: none;
+  }
+  
+  .review-label {
+    flex: 0 0 200px;
+    font-weight: 400;
+    color: #999;
+    font-size: 14px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .review-value-highlighted {
+    background: #F7F7F7;  
+  }
+  .review-value {
+    flex: 1;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .review-value strong {
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .review-dates {
+    color: #0056A3;
+  }
+  
+  .verified-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #D4EDDA;
+    color: #155724;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 8px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .review-service-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  
+  .service-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #FFFFFF;
+    border: 1.5px solid #0056A3;
+    border-radius: 16px;
+    color: #0056A3;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .review-locations {
+    margin-top: 16px;
+  }
+  
+  .location-box {
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    background: #FFFFFF;
+  }
+  
+  .location-box-highlighted {
+    background: #E6F2FF;
+    border: 1px solid #0056A3;
+  }
+  
+  .location-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 8px 0;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .location-address {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .location-details {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .location-days {
+    font-size: 14px;
+    color: #333;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  /* =================================================================
+     SUBMIT CONSENT SECTION
+     ================================================================= */
+  .submit-consent-section {
+    margin-top: 32px;
+    padding: 25px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    background: #FFFFFF;
+  }
+  
+  .submit-consent-section h3 {
+    margin: 0 0 16px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .consent-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 16px;
+    font-family: 'Nunito Sans', sans-serif;
+    color: #333;
+  }
+  
+  .consent-checkbox input[type="checkbox"] {
+    margin-top: 2px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  
+  .consent-text {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .download-buttons {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .btn-download {
+    padding: 10px 20px;
+    background: #FFFFFF;
+    color: #0056A3;
+    border: 1.5px solid #0056A3;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Nunito Sans', sans-serif;
+  }
+  
+  .btn-download:hover {
+    background: #F0F7FF;
+  }
+  
+
+  textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Nunito Sans', sans-serif;
+    resize: vertical;
+  }
+  
+  textarea:focus {
+    outline: none;
+    border-color: #1e4d8b;
+    box-shadow: 0 0 0 2px rgba(30, 77, 139, 0.1);
+  }
+  
+  /* =========================
+     RESPONSIVE - TABLET
+     ========================*/
+  @media (max-width: 1024px) {
+    .step-container {
+      padding: 32px 24px 56px 24px;
+    }
+  
+    .form-row-three {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  
+    .service-grid-three-col {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .file-upload-section {
+      padding: 32px 24px 56px 24px;
+    }
+  }
+  
+  /* ====================
+     RESPONSIVE - MOBILE
+     ======================= */
+  @media (max-width: 768px) {
+    .step-container {
+      padding: 32px 20px 48px 20px;
+    }
+  
+    .form-row,
+    .form-row-three {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  
+    .step-container h2 {
+      font-size: 20px;
+      margin-bottom: 32px;
+    }
+  
+    .step-container h3 {
+      margin-top: 32px;
+      font-size: 16px;
+    }
+  
+    .email-verification {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .radio-inline {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .location-cards {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+  
+    .service-grid-three-col,
+    .service-grid-2x2 {
+      grid-template-columns: 1fr;
+    }
+  
+    .service-tabs {
+      overflow-x: scroll;
+    }
+  
+    .review-item {
+      flex-direction: column;
+      gap: 4px;
+    }
+  
+    .review-label {
+      flex: none;
+    }
+  
+    .review-value {
+      text-align: left;
+    }
+  
+    .download-buttons {
+      flex-direction: column;
+    }
+  
+    .btn-download {
+      width: 100%;
+    }
+  
+    .file-upload-section {
+      padding: 32px 20px 48px 20px;
+    }
+  
+    .file-drop-zone {
+      padding: 48px 20px;
+    }
+  
+    .question-section {
+      margin-bottom: 48px;
+    }
+  
+    .contact-section {
+      margin-bottom: 48px;
+    }
+  }
